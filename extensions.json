@@ -2678,6 +2678,29 @@
             "remote-control"
         ],
         "featuredInHammerheadLibrary": false
+    },
+    {
+        "name": "KarooGPSSignal",
+        "compatibility": "both",
+        "addedAt": "2026-12-08",
+        "homepage": "https://github.com/madooroy/KarooGPSSignal",
+        "manifest": "https://github.com/madooroy/KarooGPSSignal/releases/latest/download/manifest.json",
+        "features": [
+            "GPS signal bars and level from the strongest satellites",
+            "Satellites used and in view, per constellation",
+            "GPS accuracy in metres and feet",
+            "Garmin-style sky view of the satellites",
+            "Signal history strip for the ride",
+            "Save GPS signal, satellites and accuracy in FIT files",
+            "Reads the Karoo's GPS without switching it on"
+        ],
+        "tags": [
+            "data-fields",
+            "gps",
+            "satellites",
+            "fit-recording"
+        ],
+        "featuredInHammerheadLibrary": false
     }
   ]
 }
