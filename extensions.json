@@ -2701,6 +2701,29 @@
             "fit-recording"
         ],
         "featuredInHammerheadLibrary": false
+    },
+    {
+        "name": "Campy Karoo",
+        "compatibility": "both",
+        "addedAt": "2026-12-12",
+        "homepage": "https://github.com/mopheadpersona/campy-karoo",
+        "manifest": "https://github.com/mopheadpersona/campy-karoo/releases/latest/download/manifest.json",
+        "features": [
+            "Makes the Smart Buttons of Campagnolo 13-speed wireless groupsets work on the Karoo",
+            "Click, double click and long press on each side, every one configurable",
+            "Previous and next page, zoom, Rain Lock, Battery Save, Control Center and lap from the levers",
+            "Needs two permissions, given once over adb",
+            "Experimental, off by default: virtual gears on a Bluetooth FTMS trainer with the shift levers, and ERG workouts from .zwo files (Karoo 3)"
+        ],
+        "tags": [
+            "campagnolo",
+            "shifting",
+            "controls",
+            "remote-control",
+            "ant-plus",
+            "indoor-training"
+        ],
+        "featuredInHammerheadLibrary": false
     }
   ]
 }
