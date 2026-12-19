@@ -20,6 +20,7 @@ Available at [https://timklge.github.io/awesome-karoo](https://timklge.github.io
   - [karoo-ext](#karoo-ext)
   - [karoo-custom-mapstyle](#karoo-custom-mapstyle)
   - [karoo-bulk-exporter](#karoo-bulk-exporter)
+  - [TrailforksFusedGPS](#trailforksfusedgps)
 - [Contributing](#contributing)
 - [Building the website](#building-the-website)
 - [License](#license)
@@ -85,6 +86,10 @@ This custom map style for the Hammerhead Karoo improves clarity, visibility, and
 ### karoo-bulk-exporter
 
 A PowerShell-based bulk exporter for routes from the Hammerhead dashboard. [dansoft-ch/karoo-gpx-bulk-exporter](https://github.com/dansoft-ch/karoo-gpx-bulk-exporter)
+
+### TrailforksFusedGPS
+
+A small Android app for the Karoo 3 that makes sideloaded map apps such as Trailforks follow your position continuously. It forwards the Karoo's own GPS fixes to Android's "fused" location provider, which never delivers positions on the Karoo. Installed via adb. [dansoft-ch/Karoo-TrailforksGPS](https://github.com/dansoft-ch/Karoo-TrailforksGPS)
 
 ## Contributing
 
