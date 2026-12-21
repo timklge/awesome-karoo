@@ -2678,6 +2678,72 @@
             "remote-control"
         ],
         "featuredInHammerheadLibrary": false
+    },
+    {
+        "name": "KarooGPSSignal",
+        "compatibility": "both",
+        "addedAt": "2026-12-08",
+        "homepage": "https://github.com/madooroy/KarooGPSSignal",
+        "manifest": "https://github.com/madooroy/KarooGPSSignal/releases/latest/download/manifest.json",
+        "features": [
+            "GPS signal bars and level from the strongest satellites",
+            "Satellites used and in view, per constellation",
+            "GPS accuracy in metres and feet",
+            "Garmin-style sky view of the satellites",
+            "Signal history strip for the ride",
+            "Save GPS signal, satellites and accuracy in FIT files",
+            "Reads the Karoo's GPS without switching it on"
+        ],
+        "tags": [
+            "data-fields",
+            "gps",
+            "satellites",
+            "fit-recording"
+        ],
+        "featuredInHammerheadLibrary": false
+    },
+    {
+        "name": "Campy Karoo",
+        "compatibility": "both",
+        "addedAt": "2026-12-12",
+        "homepage": "https://github.com/mopheadpersona/campy-karoo",
+        "manifest": "https://github.com/mopheadpersona/campy-karoo/releases/latest/download/manifest.json",
+        "features": [
+            "Makes the Smart Buttons of Campagnolo 13-speed wireless groupsets work on the Karoo",
+            "Click, double click and long press on each side, every one configurable",
+            "Previous and next page, zoom, Rain Lock, Battery Save, Control Center and lap from the levers",
+            "Needs two permissions, given once over adb",
+            "Experimental, off by default: virtual gears on a Bluetooth FTMS trainer with the shift levers, and ERG workouts from .zwo files (Karoo 3)"
+        ],
+        "tags": [
+            "campagnolo",
+            "shifting",
+            "controls",
+            "remote-control",
+            "ant-plus",
+            "indoor-training"
+        ],
+        "featuredInHammerheadLibrary": false
+    },
+        {
+      "name": "Homewind",
+      "compatibility": "k3",
+      "addedAt": "2026-12-16",
+      "homepage": "https://github.com/mLihs/Homewind-Bike-Computer",
+      "manifest": "https://github.com/mLihs/Homewind-Bike-Computer/releases/download/karoo3-latest/manifest.json",
+      "features": [
+        "Turns Xiaomi or Dyson fans into a training fan that follows heart rate and power",
+        "Two ways to run it: with a Homewind device on your Wi-Fi, or the Karoo controls up to four fans itself",
+        "Three modes: Pure follows heart rate, Smart falls slowly after hard efforts, Hybrid adds power so the fan reacts before heart rate does",
+        "Fields for fan speed, mode and each fan's state, plus graphs of fan speed and heart rate over the last 10 minutes",
+        "Shift the heart rate range and switch modes from the touch screen, SRAM AXS bonus buttons or Wireless Blips",
+        "Fan setup on the Karoo: Xiaomi login by QR code, Dyson login by e-mail code; fans run only while a ride records",
+        "Beta: virtual shifting and steering for MyWhoosh and other OpenBikeControl apps",
+        "Demo mode with a simulated ride",
+        "Free for private, non-commercial use (Homewind License)"
+      ],
+      "tags": ["indoor-training", "fan", "heart-rate", "power", "wifi", "controls", "remote-control", "data-fields", "shifting"],
+      "featuredInHammerheadLibrary": false
     }
   ]
 }
