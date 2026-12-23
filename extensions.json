@@ -2725,7 +2725,7 @@
         ],
         "featuredInHammerheadLibrary": false
     },
-        {
+    {
       "name": "Homewind",
       "compatibility": "k3",
       "addedAt": "2026-12-16",
@@ -2745,7 +2745,28 @@
       "tags": ["indoor-training", "fan", "heart-rate", "power", "wifi", "controls", "remote-control", "data-fields", "shifting"],
       "featuredInHammerheadLibrary": false
     },
-        {
+    {
+      "name": "TrailforksFusedGPS",
+      "compatibility": "both",
+      "addedAt": "2026-12-21",
+      "homepage": "https://github.com/dansoft-ch/Karoo-TrailforksGPS",
+      "manifest": null,
+      "features": [
+        "Makes sideloaded map apps such as Trailforks follow your position continuously",
+        "Forwards the Karoo's own GPS fixes to Android's fused location provider, which never delivers positions on the Karoo",
+        "Leaves the regular GPS provider untouched, so the ride app and ride recording are unaffected",
+        "Starts automatically at boot",
+        "Installed and granted permissions via adb",
+        "Open source (Apache 2.0)"
+      ],
+      "tags": [
+        "gps",
+        "maps",
+        "navigation",
+        "trailforks"
+      ]
+    },
+    {
       "name": "Karoo DFA a1",
       "compatibility": "both",
       "addedAt": "2026-12-20",
