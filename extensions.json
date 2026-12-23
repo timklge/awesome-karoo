@@ -1086,14 +1086,14 @@
       "homepage": "https://github.com/jakubfoglar/waybook-karoo",
       "manifest": "https://github.com/jakubfoglar/waybook-karoo/releases/latest/download/manifest.json",
       "features": [
-        "Find cafés, water, bike shops and sights along a route or nearby",
-        "See how far ahead each stop is and how far it is off route",
-        "Drag along the elevation profile to explore stops before or after a climb",
-        "Check opening hours, photos and Google reviews where available",
-        "View cached stops offline as map pins or a list",
-        "Show upcoming stops in ride data fields",
-        "Plan at waybook.cc and sync saved routes to Karoo through SRAM",
-        "Pair Waybook to sync starred places and private notes"
+        "Web route planner at waybook.cc with automatic Karoo sync via Hammerhead Dashboard",
+        "Starred places and private notes synced between the planner and the paired Waybook app",
+        "Category filters for cafés, water, bike shops and more along your route or nearby",
+        "Map pins and an interactive elevation profile showing stops along the route",
+        "Place descriptions, opening hours, photos and Google reviews where available",
+        "Offline access to previously loaded stops and place details",
+        "Ride data fields for upcoming stops",
+        "Light and dark modes"
       ],
       "tags": [
         "navigation",
