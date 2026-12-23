@@ -2744,6 +2744,28 @@
       ],
       "tags": ["indoor-training", "fan", "heart-rate", "power", "wifi", "controls", "remote-control", "data-fields", "shifting"],
       "featuredInHammerheadLibrary": false
+    },
+        {
+      "name": "Karoo DFA a1",
+      "compatibility": "both",
+      "addedAt": "2026-12-20",
+      "homepage": "https://github.com/dive007/karoo-dfa-a1",
+      "manifest": null,
+      "features": [
+        "Live DFA alpha 1 data field (Polar H10 and H9)",
+        "Live respiration rate (HRV-RSA) and HRV artifact status data fields",
+        "1 Hz FIT developer field recording (dfa_a1, respiration_rate, hrv_artifacts, hrv_rmssd)",
+        "Built-in Karoo HR sensor bridge for single-BLE-channel straps",
+        "Fully offline with no account or subscription required"
+      ],
+      "tags": [
+        "data-fields",
+        "training",
+        "hrv",
+        "sensors",
+        "fit"
+      ],
+      "featuredInHammerheadLibrary": false
     }
   ]
 }
