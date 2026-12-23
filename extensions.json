@@ -1086,18 +1086,22 @@
       "homepage": "https://github.com/jakubfoglar/waybook-karoo",
       "manifest": "https://github.com/jakubfoglar/waybook-karoo/releases/latest/download/manifest.json",
       "features": [
-        "Discover interesting stops around a loaded route",
-        "Display POI map pins with offline access after caching",
-        "Photos, summaries and practical information for attractions",
-        "Google Maps reviews, ratings and photos",
-        "Find places nearby in real time",
-        "Show next stops in ride data fields"
+        "Find cafés, water, bike shops and sights along a route or nearby",
+        "See how far ahead each stop is and how far it is off route",
+        "Drag along the elevation profile to explore stops before or after a climb",
+        "Check opening hours, photos and Google reviews where available",
+        "View cached stops offline as map pins or a list",
+        "Show upcoming stops in ride data fields",
+        "Plan at waybook.cc and sync saved routes to Karoo through SRAM",
+        "Pair Waybook to sync starred places and private notes"
       ],
       "tags": [
         "navigation",
         "pois",
         "discovery",
-        "offline"
+        "offline",
+        "route-planning",
+        "sync"
       ],
       "featuredInHammerheadLibrary": true
     },
