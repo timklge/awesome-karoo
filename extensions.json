@@ -1091,8 +1091,7 @@
         "Display POI map pins with offline access after caching",
         "Photos, summaries and practical info for cafés, sights and more",
         "Google Maps reviews, ratings and photos",
-        "Find places nearby in real time",
-        
+        "Find places nearby in real time"
       ],
       "tags": [
         "navigation",
@@ -2767,7 +2766,8 @@
         "maps",
         "navigation",
         "trailforks"
-      ]
+      ],
+      "featuredInHammerheadLibrary": false
     },
     {
       "name": "Karoo DFA a1",
