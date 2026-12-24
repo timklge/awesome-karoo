@@ -1081,23 +1081,26 @@
     },
     {
       "name": "Waybook",
-      "compatibility": "k3",
+      "compatibility": "both",
       "addedAt": "2026-10-01",
       "homepage": "https://github.com/jakubfoglar/waybook-karoo",
       "manifest": "https://github.com/jakubfoglar/waybook-karoo/releases/latest/download/manifest.json",
       "features": [
-        "Discover interesting stops around a loaded route",
+        "Discover interesting places around a loaded route",
+        "Sync routes, starred places and private notes from the Waybook web planner",
         "Display POI map pins with offline access after caching",
-        "Photos, summaries and practical information for attractions",
+        "Photos, summaries and practical info for cafés, sights and more",
         "Google Maps reviews, ratings and photos",
         "Find places nearby in real time",
-        "Show next stops in ride data fields"
+        
       ],
       "tags": [
         "navigation",
         "pois",
         "discovery",
-        "offline"
+        "offline",
+        "route-planning",
+        "sync"
       ],
       "featuredInHammerheadLibrary": true
     },
