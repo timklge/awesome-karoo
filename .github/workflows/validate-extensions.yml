@@ -1,0 +1,29 @@
+name: Validate extensions.json
+
+on:
+  pull_request:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-extensions-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Install check-jsonschema
+        run: pip install check-jsonschema
+      - name: Validate extensions.schema.json
+        run: check-jsonschema --check-metaschema extensions.schema.json
+      - name: Validate extensions.json against schema
+        run: check-jsonschema --schemafile extensions.schema.json extensions.json

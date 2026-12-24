@@ -3,7 +3,6 @@ name: Deploy site to GitHub Pages
 on:
   push:
     branches: [master]
-  pull_request:
   schedule:
     # Refresh versions and repository statistics daily, even without commits.
     - cron: '23 4 * * *'
@@ -29,19 +28,17 @@ jobs:
         working-directory: generator
         run: go test -race ./...
       - name: Build static site
-        if: github.event_name != 'pull_request'
         working-directory: generator
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: go run .
       - name: Upload site
-        if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
         with:
           path: generator/output
 
   deploy:
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master'
+    if: github.ref == 'refs/heads/master'
     needs: build
     runs-on: ubuntu-latest
     permissions:
