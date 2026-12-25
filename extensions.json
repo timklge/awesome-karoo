@@ -2774,7 +2774,7 @@
       "compatibility": "both",
       "addedAt": "2026-12-20",
       "homepage": "https://github.com/dive007/karoo-dfa-a1",
-      "manifest": null,
+     "manifest": "https://github.com/dive007/karoo-dfa-a1/releases/latest/download/manifest.json",
       "features": [
         "Live DFA alpha 1 data field (Polar H10 and H9)",
         "Live respiration rate (HRV-RSA) and HRV artifact status data fields",
