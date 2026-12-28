@@ -2790,6 +2790,29 @@
         "fit"
       ],
       "featuredInHammerheadLibrary": false
+    },
+    {
+      "name": "Doppio",
+      "compatibility": "k3",
+      "addedAt": "2026-12-28",
+      "homepage": "https://doppiocycling.com/",
+      "manifest": "https://github.com/alex-sysmetica/karoo-doppio/releases/latest/download/manifest.json",
+      "features": [
+        "Two values in one data field: the main one large, the second beside it or up by the field's name",
+        "44 ready-made pairs, such as speed with average speed, power with power zone and ETA with sunset",
+        "Your own pairs from 80 values",
+        "An icon for every value, with marks for average, maximum and lap",
+        "Set up on the Karoo itself, by touch or with the buttons",
+        "English, German, Polish, Ukrainian and Japanese"
+      ],
+      "tags": [
+        "data-fields",
+        "customization",
+        "power",
+        "heart-rate",
+        "navigation"
+      ],
+      "featuredInHammerheadLibrary": false
     }
   ]
 }
