@@ -2774,11 +2774,13 @@
       "compatibility": "both",
       "addedAt": "2026-12-20",
       "homepage": "https://github.com/dive007/karoo-dfa-a1",
-     "manifest": "https://github.com/dive007/karoo-dfa-a1/releases/latest/download/manifest.json",
+      "manifest": "https://github.com/dive007/karoo-dfa-a1/releases/latest/download/manifest.json",
       "features": [
-        "Live DFA alpha 1 data field (Polar H10 and H9)",
-        "Live respiration rate (HRV-RSA) and HRV artifact status data fields",
-        "1 Hz FIT developer field recording (dfa_a1, respiration_rate, hrv_artifacts, hrv_rmssd)",
+        "Live DFA alpha 1 data field with Lipponen-Tarvainen artifact correction (Polar H10 and H9)",
+        "Live '!' signal-quality indicator flagging high RR artifacts or non-stationary HR transitions (e.g. after coasting or surges)",
+        "Live respiration rate (HRV-RSA via Welch-PSD with anti-aliasing) and HRV artifact/RMSSD status data fields",
+        "1 Hz FIT developer field recording (dfa_a1, respiration_rate, hrv_artifacts, hrv_rmssd) plus artifact-filtered session summaries",
+        "Lossless raw beat-to-beat RR interval FIT logging (rr_pack_0, rr_pack_1) for offline HRV recomputation",
         "Built-in Karoo HR sensor bridge for single-BLE-channel straps",
         "Fully offline with no account or subscription required"
       ],
