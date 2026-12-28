@@ -255,6 +255,54 @@ func TestZeroCountsAndNonGithub(t *testing.T) {
 	}
 }
 
+func TestRepositorySource(t *testing.T) {
+	const githubManifest = "https://github.com/owner/repo/releases/latest/download/manifest.json"
+	for name, test := range map[string]struct{ homepage, manifest, repo, author string }{
+		"homepage before manifest": {"https://github.com/first/app", githubManifest, "first/app", "first"},
+		"manifest":                 {"https://example.org/app", githubManifest, "owner/repo", "owner"},
+		"neither":                  {"https://example.org/app", "https://example.org/manifest.json", "", "example.org"},
+	} {
+		t.Run(name, func(t *testing.T) {
+			var requested []string
+			c := &metadataClient{
+				apiBase: "https://api.example.org", token: "test-token",
+				warn: func(format string, args ...any) { t.Errorf(format, args...) },
+				http: &http.Client{Transport: roundTripFunc(func(r *http.Request) (*http.Response, error) {
+					body := `{"latestVersion":"1.0"}`
+					if r.URL.Host == "api.example.org" {
+						requested = append(requested, r.URL.Path)
+						body = `{"stargazers_count":5}`
+						if strings.HasSuffix(r.URL.Path, "/releases") {
+							body = `[{"assets":[{"name":"app.apk","download_count":7}]}]`
+						}
+					} else if r.Header.Get("Authorization") != "" {
+						t.Error("GitHub token leaked to manifest server")
+					}
+					return &http.Response{StatusCode: http.StatusOK, Body: io.NopCloser(strings.NewReader(body))}, nil
+				})},
+			}
+			e := c.enrich(context.Background(), extension{
+				Homepage: test.homepage, Manifest: &test.manifest, Features: []string{"Feature"},
+			})
+			if e.URL != test.homepage || e.Author != test.author {
+				t.Errorf("url=%q author=%q, want %q and %q", e.URL, e.Author, test.homepage, test.author)
+			}
+			if test.repo == "" {
+				if len(requested) != 0 || e.Stars != nil || e.Downloads != nil {
+					t.Fatalf("no repository, but requested %v: %+v", requested, e)
+				}
+				return
+			}
+			if want := []string{"/repos/" + test.repo, "/repos/" + test.repo + "/releases"}; !reflect.DeepEqual(requested, want) {
+				t.Errorf("requested %v, want %v", requested, want)
+			}
+			if e.Stars == nil || *e.Stars != 5 || e.Downloads == nil || *e.Downloads != 7 {
+				t.Errorf("incorrect counts: %+v", e)
+			}
+		})
+	}
+}
+
 type roundTripFunc func(*http.Request) (*http.Response, error)
 
 func (f roundTripFunc) RoundTrip(r *http.Request) (*http.Response, error) { return f(r) }

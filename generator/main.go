@@ -269,6 +269,10 @@ func (c *metadataClient) enrich(ctx context.Context, ext extension) entry {
 		}
 	}
 	repo := githubRepo(ext.Homepage)
+	if repo == "" && ext.Manifest != nil {
+		// Extensions with a website of their own may still be released on GitHub.
+		repo = githubRepo(*ext.Manifest)
+	}
 	if repo == "" {
 		return e
 	}
